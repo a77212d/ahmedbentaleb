@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>حجز الكورسات</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>منصة تعليمية حديثة</h1>
+    </header>
+
+    <div class="card">
+        <h1>🎓 حجز الكورسات</h1>
+        <h3><p>أدخل بيانات المتدرب</p></h3>
+
+        <input type="text" id="name" placeholder="اسمك الكامل">
+        <input type="number" id="age" placeholder="العمر">
+        <input type="tel" id="phone" placeholder="رقم الهاتف">
+
+
+<select id="course">
+    <option value="20">تصميم الويب</option>
+    <option value="30">تصميم قواعد بيانات</option>
+    <option value="20">برمجة شبكات</option>
+    <option value="10">برمجة كاميرات</option>
+    <option value="20">أمن شبكات</option>
+    <option value="30">أمن سيبراني</option>
+</select>
+
+        <button onclick="book()">حجز الكورس</button>
+
+        <p id="result"></p>
+    <h3><a class="about-btn" href="about.html">عن المنصة</a></h3>
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
